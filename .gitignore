@@ -1,0 +1,21 @@
+# mdBook build output
+/book/
+
+# Rust build output
+/target/
+**/target/
+
+# Local editor and OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local env/config
+.env
+.env.*
+!.env.example
+
+# Temporary local data
+.tmp/
+.moneylog/

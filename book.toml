@@ -1,0 +1,28 @@
+[book]
+title = "Rust Application Guide"
+authors = ["Rust Application Guide"]
+description = "A practical mdBook for learning Rust through real application domains, from CLI tools to desktop, web, async, data, and release engineering."
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+git-repository-url = ""
+edit-url-template = ""
+site-url = "/"
+default-theme = "rust"
+preferred-dark-theme = "ayu"
+mathjax-support = false
+no-section-label = false
+additional-css = []
+additional-js = []
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.print]
+enable = true
